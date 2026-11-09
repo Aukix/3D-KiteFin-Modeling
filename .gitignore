@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 3D Modeler & ML Large Models / Cache (Crucial - over 5GB of model weights)
+shap_e_model_cache/
+**/shap_e_model_cache/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Exports & Generated files
+**/exports/*
+!**/exports/.gitkeep
+test_exports/
+**/test_exports/
+*.tmp
+*.log
+*.gcode
+
+# IDE & OS
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
